@@ -1,4 +1,4 @@
-[Русская версия](https://quartrauq.com/privacy-policy.html)
+[Русская версия](https://quartrauq.com/privacy-policy.html)\
 Privacy Policy
 Last updated: March 31, 2026
 Welcome to "1v1 fighting game - Quartrauq"! This document explains how we handle your data when you use our application. We respect your privacy and strive to be transparent about the information we collect.
