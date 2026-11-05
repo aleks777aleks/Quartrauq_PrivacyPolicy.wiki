@@ -1,7 +1,7 @@
 [Русская версия](https://quartrauq.com/privacy-policy.html)\
 Privacy Policy\
 Last updated: March 31, 2026\
-Welcome to "1v1 fighting game - Quartrauq"! This document explains how we handle your data when you use our application. We respect your privacy and strive to be transparent about the information we collect.\
+Welcome to "1v1 fighting game - Quartrauq"! This document explains how we handle your data when you use our application. We respect your privacy and strive to be transparent about the information we collect.
 
 Developer: Aleksey Serdyukov/ Serdyukov Aleksey
 
@@ -87,14 +87,14 @@ Learn more: [AppMetrica Privacy Policy](https://yandex.ru/legal/metrica_termsofu
 3. How We Use Your Information
 The collected information is used exclusively for:
 
-✅ Ensuring your account functions (login and password access)
-✅ Saving game progress
-✅ Providing network functionality through Photon Fusion 2 (online mode)
-✅ Supporting and improving game functionality, fixing bugs
-✅ Analyzing how users interact with the game (for development purposes)
-✅ Displaying ads (including personalized ads, depending on your settings and regional laws)
-✅ Ensuring security and preventing fraud
-✅ Tracking account activity for automatic deletion of inactive accounts
+✅ Ensuring your account functions (login and password access)\
+✅ Saving game progress\
+✅ Providing network functionality through Photon Fusion 2 (online mode)\
+✅ Supporting and improving game functionality, fixing bugs\
+✅ Analyzing how users interact with the game (for development purposes)\
+✅ Displaying ads (including personalized ads, depending on your settings and regional laws)\
+✅ Ensuring security and preventing fraud\
+✅ Tracking account activity for automatic deletion of inactive accounts\
 We do not use your data for any purposes not described in this Policy.
 
 4. Data Transfer to Third Parties
